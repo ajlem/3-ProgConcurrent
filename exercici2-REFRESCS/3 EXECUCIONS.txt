@@ -1,0 +1,144 @@
+--- EXECUCIÓ 1 ---
+En aquesta execució tindrem 2 clients i 5 reponedors
+
+Simulació amb 2 clients i 5 Reposadors
+********** La màquina està preparada
+     El reposador 1 comença a treballar
+     El reposador 2 comença a treballar
+     El reposador 3 comença a treballar
+     El reposador 4 comença a treballar
+     El reposador 5 comença a treballar
+Aina diu: Hola, avui faré 1 consumicions
+Bernat diu: Hola, avui faré 7 consumicions
+++++++++++ El reposador 4 reposa 10 refrescs, ara n'hi ha 10
+---------- Aina agafa el refresc 1 / 1 a la màquina en queden 9
+++++++++++ El reposador 2 reposa 1 refrescs, ara n'hi ha 10
+Aina acaba i se'n va, queden 1 clients >>>>>>>>>>
+---------- Bernat agafa el refresc 1 / 7 a la màquina en queden 9
+++++++++++ El reposador 2 reposa 1 refrescs, ara n'hi ha 10
+---------- Bernat agafa el refresc 2 / 7 a la màquina en queden 9
+++++++++++ El reposador 1 reposa 1 refrescs, ara n'hi ha 10
+---------- Bernat agafa el refresc 3 / 7 a la màquina en queden 9
+---------- Bernat agafa el refresc 4 / 7 a la màquina en queden 8
+++++++++++ El reposador 3 reposa 2 refrescs, ara n'hi ha 10
+---------- Bernat agafa el refresc 5 / 7 a la màquina en queden 9
+---------- Bernat agafa el refresc 6 / 7 a la màquina en queden 8
+---------- Bernat agafa el refresc 7 / 7 a la màquina en queden 7
+Bernat acaba i se'n va, queden 0 clients >>>>>>>>>>
+++++++++++ El reposador 1 reposa 3 refrescs, ara n'hi ha 10
+++++++++++ El reposador 1 diu: No hi ha clients me’n vaig
+     El reposador 1 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 5 diu: No hi ha clients me’n vaig
+     El reposador 5 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 3 diu: No hi ha clients me’n vaig
+     El reposador 3 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 2 diu: No hi ha clients me’n vaig
+     El reposador 2 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 4 diu: No hi ha clients me’n vaig
+     El reposador 4 acaba i se'n va >>>>>>>>>>
+
+--- EXECUCIÓ 2 ---
+En aquesta tenim 4 clients i 9 reponedors. Es pot observar clarament molts d'intercalats, sense que això afecti a la secció crítica.
+
+Simulació amb 4 clients i 9 Reposadors
+********** La màquina està preparada
+     El reposador 1 comença a treballar
+     El reposador 2 comença a treballar
+     El reposador 3 comença a treballar
+     El reposador 4 comença a treballar
+     El reposador 5 comença a treballar
+     El reposador 6 comença a treballar
+     El reposador 7 comença a treballar
+     El reposador 8 comença a treballar
+     El reposador 9 comença a treballar
+Aina diu: Hola, avui faré 6 consumicions
+Bernat diu: Hola, avui faré 0 consumicions
+Bernat acaba i se'n va, queden 3 clients >>>>>>>>>>
+Bel diu: Hola, avui faré 8 consumicions
+Albert diu: Hola, avui faré 7 consumicions
+++++++++++ El reposador 1 reposa 10 refrescs, ara n'hi ha 10
+---------- Aina agafa el refresc 1 / 6 a la màquina en queden 9
+---------- Bel agafa el refresc 1 / 8 a la màquina en queden 8
+---------- Albert agafa el refresc 1 / 7 a la màquina en queden 7
+++++++++++ El reposador 6 reposa 3 refrescs, ara n'hi ha 10
+---------- Aina agafa el refresc 2 / 6 a la màquina en queden 9
+---------- Bel agafa el refresc 2 / 8 a la màquina en queden 8
+---------- Albert agafa el refresc 2 / 7 a la màquina en queden 7
+++++++++++ El reposador 1 reposa 3 refrescs, ara n'hi ha 10
+---------- Bel agafa el refresc 3 / 8 a la màquina en queden 9
+---------- Bel agafa el refresc 4 / 8 a la màquina en queden 8
+++++++++++ El reposador 8 reposa 2 refrescs, ara n'hi ha 10
+---------- Aina agafa el refresc 3 / 6 a la màquina en queden 9
+---------- Albert agafa el refresc 3 / 7 a la màquina en queden 8
+---------- Bel agafa el refresc 5 / 8 a la màquina en queden 7
+++++++++++ El reposador 2 reposa 3 refrescs, ara n'hi ha 10
+---------- Aina agafa el refresc 4 / 6 a la màquina en queden 9
+---------- Albert agafa el refresc 4 / 7 a la màquina en queden 8
+---------- Bel agafa el refresc 6 / 8 a la màquina en queden 7
+---------- Bel agafa el refresc 7 / 8 a la màquina en queden 6
+++++++++++ El reposador 1 reposa 4 refrescs, ara n'hi ha 10
+---------- Albert agafa el refresc 5 / 7 a la màquina en queden 9
+++++++++++ El reposador 2 reposa 1 refrescs, ara n'hi ha 10
+---------- Aina agafa el refresc 5 / 6 a la màquina en queden 9
+++++++++++ El reposador 6 reposa 1 refrescs, ara n'hi ha 10
+---------- Albert agafa el refresc 6 / 7 a la màquina en queden 9
+---------- Albert agafa el refresc 7 / 7 a la màquina en queden 8
+++++++++++ El reposador 7 reposa 2 refrescs, ara n'hi ha 10
+---------- Bel agafa el refresc 8 / 8 a la màquina en queden 9
+Bel acaba i se'n va, queden 2 clients >>>>>>>>>>
+Albert acaba i se'n va, queden 1 clients >>>>>>>>>>
+++++++++++ El reposador 1 reposa 1 refrescs, ara n'hi ha 10
+---------- Aina agafa el refresc 6 / 6 a la màquina en queden 9
+Aina acaba i se'n va, queden 0 clients >>>>>>>>>>
+++++++++++ El reposador 9 reposa 1 refrescs, ara n'hi ha 10
+++++++++++ El reposador 9 diu: No hi ha clients me’n vaig
+     El reposador 9 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 7 diu: No hi ha clients me’n vaig
+     El reposador 7 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 4 diu: No hi ha clients me’n vaig
+     El reposador 4 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 5 diu: No hi ha clients me’n vaig
+     El reposador 5 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 6 diu: No hi ha clients me’n vaig
+     El reposador 6 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 8 diu: No hi ha clients me’n vaig
+     El reposador 8 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 1 diu: No hi ha clients me’n vaig
+     El reposador 1 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 3 diu: No hi ha clients me’n vaig
+     El reposador 3 acaba i se'n va >>>>>>>>>>
+++++++++++ El reposador 2 diu: No hi ha clients me’n vaig
+     El reposador 2 acaba i se'n va >>>>>>>>>>
+
+--- EXECUCIÓ 3 ---
+Execució amb 0 clients. Els reponedors simplemente se'n van
+
+Simulació amb 0 clients i 9 Reposadors
+********** La màquina està preparada
+     El reposador 1 comença a treballar
+++++++++++ El reposador 1 diu: No hi ha clients me’n vaig
+     El reposador 1 acaba i se'n va >>>>>>>>>>
+     El reposador 2 comença a treballar
+++++++++++ El reposador 2 diu: No hi ha clients me’n vaig
+     El reposador 2 acaba i se'n va >>>>>>>>>>
+     El reposador 3 comença a treballar
+++++++++++ El reposador 3 diu: No hi ha clients me’n vaig
+     El reposador 3 acaba i se'n va >>>>>>>>>>
+     El reposador 4 comença a treballar
+++++++++++ El reposador 4 diu: No hi ha clients me’n vaig
+     El reposador 4 acaba i se'n va >>>>>>>>>>
+     El reposador 5 comença a treballar
+++++++++++ El reposador 5 diu: No hi ha clients me’n vaig
+     El reposador 5 acaba i se'n va >>>>>>>>>>
+     El reposador 6 comença a treballar
+++++++++++ El reposador 6 diu: No hi ha clients me’n vaig
+     El reposador 6 acaba i se'n va >>>>>>>>>>
+     El reposador 7 comença a treballar
+++++++++++ El reposador 7 diu: No hi ha clients me’n vaig
+     El reposador 7 acaba i se'n va >>>>>>>>>>
+     El reposador 8 comença a treballar
+++++++++++ El reposador 8 diu: No hi ha clients me’n vaig
+     El reposador 8 acaba i se'n va >>>>>>>>>>
+     El reposador 9 comença a treballar
+++++++++++ El reposador 9 diu: No hi ha clients me’n vaig
+     El reposador 9 acaba i se'n va >>>>>>>>>>

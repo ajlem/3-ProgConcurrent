@@ -1,0 +1,358 @@
+--- estanquer.go ---
+Hola, som l'estanquer il·legal
+He posat el tabac 1 damunt la taula
+He posat el tabac 2 damunt la taula
+He posat el misto 1 damunt la taula
+He posat el misto 2 damunt la taula
+He posat el tabac 3 damunt la taula
+He posat el misto 3 damunt la taula
+He posat el tabac 4 damunt la taula
+He posat el tabac 5 damunt la taula
+He posat el misto 4 damunt la taula
+He posat el misto 5 damunt la taula
+He posat el tabac 6 damunt la taula
+He posat el tabac 7 damunt la taula
+He posat el misto 6 damunt la taula
+He posat el misto 7 damunt la taula
+He posat el tabac 8 damunt la taula
+He posat el tabac 9 damunt la taula
+He posat el misto 8 damunt la taula
+He posat el misto 9 damunt la taula
+He posat el tabac 10 damunt la taula
+He posat el tabac 11 damunt la taula
+He posat el misto 10 damunt la taula
+He posat el misto 11 damunt la taula
+He posat el tabac 12 damunt la taula
+He posat el tabac 13 damunt la taula
+He posat el misto 12 damunt la taula
+He posat el misto 13 damunt la taula
+He posat el tabac 14 damunt la taula
+He posat el tabac 15 damunt la taula
+He posat el misto 14 damunt la taula
+He posat el misto 15 damunt la taula
+He posat el tabac 16 damunt la taula
+He posat el tabac 17 damunt la taula
+He posat el misto 16 damunt la taula
+He posat el misto 17 damunt la taula
+He posat el tabac 18 damunt la taula
+He posat el tabac 19 damunt la taula
+He posat el misto 18 damunt la taula
+He posat el misto 19 damunt la taula
+He posat el tabac 20 damunt la taula
+He posat el tabac 21 damunt la taula
+He posat el misto 20 damunt la taula
+He posat el misto 21 damunt la taula
+He posat el tabac 22 damunt la taula
+He posat el tabac 23 damunt la taula
+He posat el misto 22 damunt la taula
+He posat el misto 23 damunt la taula
+He posat el tabac 24 damunt la taula
+He posat el tabac 25 damunt la taula
+He posat el misto 24 damunt la taula
+He posat el misto 25 damunt la taula
+He posat el tabac 26 damunt la taula
+He posat el tabac 27 damunt la taula
+He posat el misto 26 damunt la taula
+He posat el misto 27 damunt la taula
+He posat el tabac 28 damunt la taula
+He posat el tabac 29 damunt la taula
+He posat el misto 28 damunt la taula
+He posat el misto 29 damunt la taula
+He posat el tabac 30 damunt la taula
+He posat el tabac 31 damunt la taula
+He posat el misto 30 damunt la taula
+He posat el misto 31 damunt la taula
+He posat el tabac 32 damunt la taula
+He posat el tabac 33 damunt la taula
+He posat el misto 32 damunt la taula
+He posat el misto 33 damunt la taula
+He posat el tabac 34 damunt la taula
+He posat el tabac 35 damunt la taula
+He posat el misto 34 damunt la taula
+He posat el misto 35 damunt la taula
+He posat el tabac 36 damunt la taula
+He posat el tabac 37 damunt la taula
+He posat el misto 36 damunt la taula
+He posat el misto 37 damunt la taula
+He posat el tabac 38 damunt la taula
+He posat el tabac 39 damunt la taula
+He posat el misto 38 damunt la taula
+He posat el misto 39 damunt la taula
+He posat el tabac 40 damunt la taula
+He posat el tabac 41 damunt la taula
+Uyuyuy la policia! Men vaig
+. . . Men duc la taula!!!!
+
+
+
+
+--- fumadorTabac.go (1) ---
+Sóm fumador. Tinc mistos però em falta tabac.
+Me dones més tabac?
+He agafat el tabac 1. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 2. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 4. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 6. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 8. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 10. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 12. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 14. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 16. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 18. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 20. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 22. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 24. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 26. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 28. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 30. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 32. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 34. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 36. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 38. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 40. Gràcies!
+. . .
+Anem que ve la policia!
+
+
+
+
+--- fumadorTabac.go (2) ---
+Sóm fumador. Tinc mistos però em falta tabac.
+Me dones més tabac?
+He agafat el tabac 3. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 5. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 7. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 9. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 11. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 13. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 15. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 17. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 19. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 21. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 23. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 25. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 27. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 29. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 31. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 33. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 35. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 37. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 39. Gràcies!
+. . .
+Me dones més tabac?
+He agafat el tabac 41. Gràcies!
+. . .
+Anem que ve la policia!
+
+
+
+
+--- fumadorMistos.go (1) ---
+Sóm fumador. Tinc tabac però em falten mistos.
+Me dones un altre misto?
+He agafat el misto 1. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 2. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 4. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 6. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 8. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 10. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 12. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 14. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 16. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 18. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 20. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 22. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 24. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 26. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 28. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 30. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 32. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 34. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 36. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 38. Gràcies!
+. . .
+Anem que ve la policia!
+
+
+
+
+--- fumadorMistos.go (2) ---
+Sóm fumador. Tinc tabac però em falten mistos.
+Me dones un altre misto?
+He agafat el misto 3. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 5. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 7. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 9. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 11. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 13. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 15. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 17. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 19. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 21. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 23. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 25. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 27. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 29. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 31. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 33. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 35. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 37. Gràcies!
+. . .
+Me dones un altre misto?
+He agafat el misto 39. Gràcies!
+. . .
+Anem que ve la policia!
+
+
+
+
+--- delator.go ---
+No sóm fumador. ALERTA! Que ve la policia
